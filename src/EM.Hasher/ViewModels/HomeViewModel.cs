@@ -21,7 +21,6 @@ using System.Threading.Tasks;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using CommunityToolkit.Mvvm.Messaging;
-using CommunityToolkit.WinUI;
 using EM.Hasher.Helpers;
 using EM.Hasher.Messages;
 using EM.Hasher.Messages.UI;
@@ -66,9 +65,11 @@ public partial class HomeViewModel : ObservableObject
         WeakReferenceMessenger.Default.Send(
             new DropFileErrorMessage(false, string.Empty));
 
-        await App.MainWindow!.DispatcherQueue.EnqueueAsync(() =>
+        await App.MainWindow!.DispatcherQueue.ExtEnqueueAsync(() =>
         {
             SelectNewFile(droppedFileName);
+
+            return Task.CompletedTask;
         });
     }
 
@@ -138,9 +139,11 @@ public partial class HomeViewModel : ObservableObject
         WeakReferenceMessenger.Default.Send(
             new DropFileErrorMessage(false, string.Empty));
 
-        await App.MainWindow!.DispatcherQueue.EnqueueAsync(() =>
+        await App.MainWindow!.DispatcherQueue.ExtEnqueueAsync(() =>
         {
             SelectNewFile(fileName);
+
+            return Task.CompletedTask;
         });
     }
 }
