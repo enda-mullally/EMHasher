@@ -28,7 +28,7 @@ https://github.com/vcsjones/AuthenticodeExaminer/compare/main...enda-mullally:Au
 
 # **Misc note:**
 
-I changed the package ID from `AuthenticodeExaminer` to `Forked-AuthenticodeExaminer` to ensure that the local NuGet package is restored instead of the version published on nuget.org.
+I changed the package ID from `AuthenticodeExaminer` to `Forked-AuthenticodeExaminer` to identify this package as a forked version.
 
 
 # **Verification:**
