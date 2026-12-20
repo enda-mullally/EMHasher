@@ -48,6 +48,11 @@ EM Hasher is a modern, simple hash calculating app (WinUI 3) built from the grou
 
 ## Release history
 
+### 20/Dec/2026 ###
+v1.6 Build(95)
+  - Minor UI improvements
+  - .NET 11, WinAppSDK & Package updates
+
 ### 23/Oct/2026 ###
 v1.5 Build(93)
   - Mini release - Package updates.
