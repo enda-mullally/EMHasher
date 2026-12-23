@@ -42,7 +42,7 @@
     <PackageReference Include="System.Diagnostics.EventLog" Version="11.0.1" />
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
     <PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.1" />
-    <PackageReference Include="WinUIEx" Version="2.9.3" />
+    <PackageReference Include="WinUIEx" Version="2.10.0" />
   </ItemGroup>
 
   <ItemGroup>
