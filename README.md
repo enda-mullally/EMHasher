@@ -50,8 +50,8 @@ EM Hasher is a modern, simple hash calculating app (WinUI 3) built from the grou
 
 ### 20/Dec/2026 ###
 v1.6 Build(95)
-  - Minor UI improvements
-  - .NET 11, WinAppSDK & Package updates
+  - Minor UI improvements.
+  - .NET 11, WinAppSDK & Package updates.
 
 ### 23/Oct/2026 ###
 v1.5 Build(93)
@@ -72,8 +72,8 @@ v1.5 Build(88)
 ### 03/Sep/2026 ###
 v1.4 Build(85)
   - Mini release
-  - UI - Settings -> Added 'Show Digital Signature' option
-  - UI - Settings -> Improved page navigation
+  - UI - Settings -> Added 'Show Digital Signature' option.
+  - UI - Settings -> Improved page navigation.
 
 ### 30/Aug/2026 ###
 v1.4 Build(84)
